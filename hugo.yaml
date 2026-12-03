@@ -1,0 +1,12 @@
+module:
+
+  mounts:
+    # The free Hugeicons (Stroke Rounded), copied in this module by
+    # scripts/sync.mjs, not imported: Go refuses the upstream repository as a
+    # module, a few of its file names hold characters a module may not have.
+    # Mounted to assets/icons/hugeicons, the folder of the set named
+    # "hugeicons": "hugeicons:name" resolves here, and so do names written
+    # without a prefix when a site sets params.icons.set to hugeicons.
+    # The upstream commit is in upstream.json. See README.
+    - source: assets
+      target: assets
